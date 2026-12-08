@@ -9,7 +9,7 @@ tags: css, http, ruby, javascript, html, ui, hypermedia, htmx, hyperscript, ui-c
 
 ---
 
-The flash alert is one more component of the internal design system I have been working on, made of [server-rendered UI components](/the-one-with-the-ruby-dsl-for-ui-components) using Ruby and [ERB](https://ruby-doc.org/stdlib/libdoc/erb/rdoc/ERB.html) templates. These are the features the flash alert provides:
+The flash alert is one more component of the internal design system I have been working on, made of [server-rendered UI components](/the-one-with-the-ruby-dsl-for-ui-components) using Ruby and [ERB](https://docs.ruby-lang.org/en/master/ERB.html) templates. These are the features the flash alert provides:
 
 - It appears at the top right of the viewport, above the page content.
 - It slides in and, after a few seconds, slides out on its own. By default, errors stay on screen longer than the rest.
@@ -18,7 +18,7 @@ The flash alert is one more component of the internal design system I have been 
 - Once an alert is gone, it is removed from the DOM, and the alerts below it move up smoothly.
 - It works on a full page load, alongside any htmx partial response, as the only content of a response, and after a client-side redirect.
 
-To show it in action, I built a small expense tracker application with [Sinatra](https://sinatrarb.com/), [htmx](https://htmx.org/), [\_hyperscript](https://hyperscript.org/) and [TailwindCSS](https://tailwindcss.com/), which is available in [this GitHub repository](https://github.com/backpackerhh/flash-alert-blog-post-demo).
+To show it in action, I built a small expense tracker application with [Sinatra](https://sinatra.run/), [htmx](https://htmx.org/), [\_hyperscript](https://hyperscript.org/) and [TailwindCSS](https://tailwindcss.com/), which is available in [this GitHub repository](https://github.com/backpackerhh/flash-alert-blog-post-demo).
 
 ## The component
 
