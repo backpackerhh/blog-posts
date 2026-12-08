@@ -405,7 +405,7 @@ Last but not least, get involved in the community the way you prefer. Follow peo
 
 In your city probably there is a Ruby group that gathers from time to time, usually monthly, to talk about the language and related stuff. For instance, in Madrid, where I am currently living, we have [Madrid.rb](https://www.madridrb.com/).
 
-Recently, I found [RubyFriends](https://rubyfriends.app/), an app that allows people to reconnect after a conference. A great idea!
+Recently, I found [RubyFriends](https://rubyfriends.app/), an app that allows people to reconnect after a conference. What a great idea!
 
 ---
 
