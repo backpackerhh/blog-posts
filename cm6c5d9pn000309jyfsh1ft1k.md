@@ -290,7 +290,7 @@ Some gems are available for any Ruby project and others are only available for R
   - [FactoryBot](https://github.com/thoughtbot/factory_bot)
   - [Capybara](https://github.com/teamcapybara/capybara)
   - [VCR](https://github.com/vcr/vcr)
-  - [RSwag](https://github.com/rswag/rswag)/[rspec-swag](https://github.com/graceful-potato/rspec-swag)
+  - [RSwag](https://github.com/rswag/rswag)/[rspec-swag](https://github.com/graceful-potato/rspec-swag) (outdated)
   - [Webmock](https://github.com/bblimke/webmock)
   - [Faker](https://github.com/faker-ruby/faker)
   - [database-cleaner](https://github.com/DatabaseCleaner/database_cleaner)
