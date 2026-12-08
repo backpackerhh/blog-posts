@@ -4,7 +4,7 @@ seoDescription: "Building flash alerts with Ruby, htmx and CSS: out-of-band swap
 datePublished: 2026-12-08T10:26:14.975Z
 cuid: cmxek0meq000008js8e2q2n5p
 slug: the-one-about-server-rendered-flash-alerts
-cover: https://cdn.hashnode.com/uploads/covers/642d433eeaad3d174f737099/401ce33c-0beb-4956-a3cf-5947666c9c03.png
+cover: https://cdn.hashnode.com/uploads/covers/642d433eeaad3d174f737099/3bf585ff-8186-46be-907f-0a32b5238b19.png
 tags: css, http, ruby, javascript, html, ui, hypermedia, htmx, hyperscript, ui-components, sinatrarb
 
 ---
